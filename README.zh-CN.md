@@ -1,5 +1,9 @@
 # aria2-mcp
 
+<!-- no-claude-badge:start -->
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-dc2626.svg)](./LICENSE) [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+<!-- no-claude-badge:end -->
+
 [English](./README.md) | 简体中文
 
 面向 AI 编程代理的**零配置、零依赖** [MCP](https://modelcontextprotocol.io) 下载服务与 [Magpie](https://usemagpie.ai) 工具插件，基于 [aria2](https://aria2.github.io/) 提供可靠的后台 HTTP(S) 文件下载能力。
